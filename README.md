@@ -9,6 +9,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=14B8A6&center=true&vCenter=true&width=650&lines=Building+Intelligent+Applications;Exploring+Agentic+AI+%26+RAG;Mobile+%7C+Backend+%7C+Machine+Learning;Turning+Ideas+into+Software" alt="Typing Animation" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/sabbir-27">
+    <img src="https://komarev.com/ghpvc/?username=sabbir-27&label=Profile%20Views&color=14b8a6&style=flat" />
+  </a>
+</p>
+
 ---
 
 ### 🧑‍💻 About Me
@@ -41,75 +47,75 @@
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 <h3>🤖 Universal AI Agent SaaS</h3>
 <p>Multi-business AI agent platform for intelligent customer interactions and booking automation.</p>
 <p><b>Tech:</b> Python · AI · SaaS · Agentic AI</p>
-<a href="https://github.com/sabbir-27/Universal-AI-Agent-SaaS-Platform">Repository</a> · <i>Private</i>
+<a href="https://github.com/sabbir-27/Universal-AI-Agent-SaaS-Platform">View Repository</a> · <i>Private</i>
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 <h3>🧠 Naif RAG</h3>
 <p>Retrieval-Augmented Generation system designed for intelligent knowledge retrieval and AI-powered responses.</p>
 <p><b>Tech:</b> Python · FastAPI · RAG</p>
-<a href="https://github.com/sabbir-27/naif_rag">Repository</a> · <i>Private</i>
+<a href="https://github.com/sabbir-27/naif_rag">View Repository</a> · <i>Private</i>
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 <h3>✈️ AI-TRAVELDESK</h3>
 <p>AI-powered travel assistance system focused on intelligent travel workflows.</p>
 <p><b>Tech:</b> Python · AI</p>
-<a href="https://github.com/sabbir-27/AI-TRAVELDESK">Repository</a>
+<a href="https://github.com/sabbir-27/AI-TRAVELDESK">View Repository</a>
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 <h3>🧳 TripPilot</h3>
 <p>AI-powered travel planning and booking application.</p>
 <p><b>Tech:</b> JavaScript · AI</p>
-<a href="https://github.com/sabbir-27/TripPilot">Repository</a> · <i>Private</i>
+<a href="https://github.com/sabbir-27/TripPilot">View Repository</a> · <i>Private</i>
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 <h3>🏥 Medi AI</h3>
 <p>AI-driven healthcare application exploring intelligent healthcare interactions.</p>
 <p><b>Tech:</b> JavaScript · AI</p>
-<a href="https://github.com/sabbir-27/medi_ai">Repository</a> · <i>Private</i>
+<a href="https://github.com/sabbir-27/medi_ai">View Repository</a> · <i>Private</i>
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 <h3>🔍 Smart Lost & Found</h3>
 <p>Lost and found management application for managing lost items and recovery workflows.</p>
 <p><b>Tech:</b> Java · MongoDB</p>
-<a href="https://github.com/sabbir-27/Smart-Lost-Found-Management-System">Repository</a>
+<a href="https://github.com/sabbir-27/Smart-Lost-Found-Management-System">View Repository</a>
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 <h3>💊 Pharmacy Management</h3>
 <p>Software for pharmacy management and operational workflows.</p>
 <p><b>Tech:</b> Software Development</p>
-<a href="https://github.com/sabbir-27/pharmacy-management-software">Repository</a> · <i>Private</i>
+<a href="https://github.com/sabbir-27/pharmacy-management-software">View Repository</a> · <i>Private</i>
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 <h3>💡 More Projects</h3>
 <p>Exploring AI, software engineering, mobile applications and intelligent systems.</p>
 <p><b>Focus:</b> Learning · Research · Development</p>
-<a href="https://github.com/sabbir-27?tab=repositories">Browse Repositories</a>
+<a href="https://github.com/sabbir-27?tab=repositories">Browse All Repositories</a>
 </td>
 </tr>
 </table>
 
 ---
 
-### 🔬 Research
+### 🔬 Research & Publications
 
 📄 **A RepVGG-Style Regional Token Transformer for Grape Leaf Disease Classification**
 
 - 🏛️ Accepted at IEEE i-COSTE 2026
-- 🔬 Research area: Computer Vision & Deep Learning
-- 🍇 Grape leaf disease classification
+- 🔬 Research Area: Computer Vision & Deep Learning
+- 🍇 Focus: Grape Leaf Disease Classification
 
 ---
 
@@ -129,7 +135,15 @@
 ### 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sabbir-27/sabbir-27/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/sabbir-27/sabbir-27/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/sabbir-27/sabbir-27/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake Animation"
+      src="https://raw.githubusercontent.com/sabbir-27/sabbir-27/output/github-contribution-grid-snake.svg"
+      width="100%" />
+  </picture>
 </p>
 
 ---
@@ -140,11 +154,16 @@
   <a href="https://github.com/sabbir-27">
     <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/">
+  <a href="https://www.linkedin.com/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-134E4A?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
+<p align="center">
+  <i>Building today. Innovating tomorrow.</i>
+</p>
+
+<!-- Animated Footer -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14b8a6,50:134e4a,100:0f172a&height=100&section=footer" width="100%" />
 </p>
