@@ -1,100 +1,103 @@
- <div align="center">
+# Hi, I'm Md. Sabbir Hossen 👋
 
-# Md. Sabbir Hossen
+### Flutter Developer | Full-Stack Developer | AI Engineer
 
-### Flutter Mobile App Developer | Full-Stack Developer | AI Engineer
-
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Building+Cross-Platform+Mobile+Apps;Developing+Scalable+Full-Stack+Systems;Engineering+AI-Powered+Solutions;Turning+Ideas+Into+Real+Products" />
-</a>
-
-<p>
+<p align="left">
   <a href="https://github.com/sabbir-27">
     <img src="https://img.shields.io/badge/GitHub-sabbir--27-181717?style=for-the-badge&logo=github" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=sabbir-27&style=for-the-badge&color=blueviolet" />
 </p>
-
-</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science and Engineering student and Research Assistant with a strong interest in software engineering, mobile application development, and Artificial Intelligence.
+I'm a Computer Science and Engineering student, Research Assistant, and aspiring AI Engineer passionate about building intelligent, scalable, and user-centered software applications.
 
-My goal is to build intelligent, scalable, and user-centered applications by combining modern software engineering practices with AI technologies.
+My interests span mobile application development, full-stack engineering, Machine Learning, Deep Learning, and AI-powered systems.
 
-- 🔭 Currently working on **AI-powered applications and full-stack systems**.
-- 🌱 Currently learning **Advanced Flutter, Full-Stack Engineering, AI/ML, and MLOps**.
-- 👯 Interested in collaborating on **Mobile Apps, Full-Stack Projects, and AI Research**.
-- 🤝 Open to learning, technical discussions, and innovative projects.
-- 💬 Ask me about **Flutter, Python, FastAPI, Machine Learning, and RAG**.
-- 📄 Research paper accepted at **IEEE i-COSTE 2026**.
-- 🎯 Career interests: **Software Engineering and AI Engineering**.
+- 🔭 Building AI-powered applications and full-stack systems.
+- 🌱 Exploring AI Engineering, Advanced Flutter, Machine Learning, and MLOps.
+- 🧠 Interested in LLMs, RAG, Computer Vision, and Agentic AI.
+- 🔬 Research Assistant at Crab Lab.
+- 📄 Research paper accepted at IEEE i-COSTE 2026.
+- 🤝 Open to collaboration, research, and innovative software projects.
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Tech Stack & Tools
 
 ### Programming Languages
-
 <p>
-<img src="https://skillicons.dev/icons?i=python,dart,java,cpp,js,ts&theme=dark" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 </p>
 
 ### Mobile & Frontend Development
-
 <p>
-<img src="https://skillicons.dev/icons?i=flutter,androidstudio,react,nextjs,html,css,tailwind,bootstrap&theme=dark" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
 </p>
 
 ### Backend Development
-
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,nestjs,express&theme=dark" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
 </p>
 
 ### Database & Storage
-
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,firebase,supabase&theme=dark" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
 </p>
 
-### AI & Machine Learning
-
+### AI, Machine Learning & Deep Learning
 <p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
 </p>
 
 ### Cloud, DevOps & Tools
-
 <p>
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,git,github,linux,ubuntu,vscode,postman,figma&theme=dark" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technology |
+| Project | Description | Technologies |
 |---|---|---|
-| [Naif RAG](https://github.com/sabbir-27/naif_rag) | Enterprise-oriented Retrieval-Augmented Generation system | Python, FastAPI, AI |
-| AI Research Projects | Computer vision and deep learning research | PyTorch, Python |
-| Flutter Applications | Cross-platform mobile application development | Flutter, Dart |
-| Full-Stack Applications | Integrated frontend, backend, and database solutions | React, Node.js, FastAPI |
+| [Naif RAG](https://github.com/sabbir-27/naif_rag) | Enterprise-oriented Retrieval-Augmented Generation system | Python, FastAPI, RAG |
+| AI Research Projects | Deep learning and computer vision research | Python, PyTorch |
+| Flutter Applications | Cross-platform mobile application development | Flutter, Dart, Firebase |
+| Full-Stack Applications | Scalable applications integrating frontend, backend, and databases | React, Node.js, FastAPI |
 
 ---
 
 ## 🔬 Research & Publications
 
-### IEEE i-COSTE 2026
+### A RepVGG-Style Regional Token Transformer for Grape Leaf Disease Classification
 
-**A RepVGG-Style Regional Token Transformer for Grape Leaf Disease Classification**
-
-- Status: Accepted
-- Research Domain: Deep Learning & Computer Vision
-- Paper ID: `ieee-icoste_3372`
+- **Conference:** IEEE i-COSTE 2026
+- **Status:** Accepted
+- **Research Domain:** Deep Learning & Computer Vision
+- **Paper ID:** `ieee-icoste_3372`
 
 ### Research Interests
 
@@ -110,67 +113,41 @@ My goal is to build intelligent, scalable, and user-centered applications by com
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sabbir-27&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabbir-27&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sabbir-27&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabbir-27&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="65%" src="https://streak-stats.demolab.com?user=sabbir-27&theme=tokyonight&hide_border=true" />
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sabbir-27&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🐍 Contribution Activity
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/sabbir-27/sabbir-27/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sabbir-27&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sabbir-27/sabbir-27/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+</p>
 
 ---
 
 ## 🤝 Let's Connect
 
-<div align="center">
-
-<a href="https://github.com/sabbir-27">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="YOUR_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-</div>
+<p>
+  <a href="https://github.com/sabbir-27">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <!-- Add your LinkedIn profile URL here -->
+  <!-- Add your professional email here -->
+</p>
 
 ---
 
-<div align="center">
+<p align="center">
+  <b>Engineering Software. Building Intelligence. Creating Impact.</b>
+</p>
 
-### "Engineering Software. Building Intelligence. Creating Impact."
-
-**Thanks for visiting my GitHub profile!**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:6A5ACD&height=120&section=footer" width="100%" />
-
-</div>
+<p align="center">
+  Thanks for visiting my profile! 🚀
+</p>
