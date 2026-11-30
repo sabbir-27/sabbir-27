@@ -15,7 +15,7 @@ jobs:
 
     steps:
       - name: Generate Snake
-        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
         with:
           github_user_name: sabbir-27
           outputs: |
@@ -23,9 +23,9 @@ jobs:
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Deploy Snake
-        uses: crazy-max/ghaction-github-pages@5859b4ea7efe6b470a5b19c570460eae9323aefc
+        uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4
         with:
           target_branch: output
           build_dir: dist
         env:
-          GITHUB_TOKEN: ${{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}}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
